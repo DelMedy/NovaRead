@@ -39,6 +39,8 @@ Large optional PC AI models are never loaded on the phone. Full-chapter OCR time
 
 Android comic downloads and their reading positions use private native files and SQLite. Existing web-stored comics are copied into this storage on first use, retaining the legacy copies. Books and progress are separate from optional packs and interface updates.
 
+To delete one downloaded chapter, open its manga in **My Library** or **Manga** and use the trash button beside that chapter. To delete the whole manga, use its card's **… → Delete entire manga**, or **Manga options** on its chapter-list page. Confirm the removal to delete the selected downloads, OCR and progress from that device. Other manga stay saved. Pause any active OCR or download first. Ordinary collection folders still use **Collections → … → Remove collection**, which keeps their documents.
+
 See the [Comic Sources guide](https://github.com/DelMedy/NovaRead/blob/main/COMIC-SOURCES.md) for the extension format and OCR languages.
 
 ## Updates and privacy
